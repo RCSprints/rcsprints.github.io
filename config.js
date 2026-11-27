@@ -4,13 +4,13 @@
 window.RCS_CONFIG = {
   "home": {
     "fall": {
+      "type": "snow",
       "amount": 10,
       "opacity": 95,
       "where": "home",
+      "from": "2026-11-27",
       "to": "2026-12-31",
-      "speed": 3,
-      "type": "snow",
-      "from": "2026-11-27"
+      "speed": 3
     },
     "theme": {
       "--bg": "#cd0404",
@@ -26,7 +26,7 @@ window.RCS_CONFIG = {
     }
   },
   "site": {
-    "hero": "https://res.cloudinary.com/dzp0rzb7/image/upload/f_auto,q_auto,w_1200/v1794426765/grcypua192qichix5b2w.jpg",
+    "hero": "https://res.cloudinary.com/dzp0rzb7/image/upload/f_auto,q_auto,w_1200/v1795795939/m8hwzguqacvqhf3vf3kd.jpg",
     "logo": "https://res.cloudinary.com/dzp0rzb7/image/upload/f_auto,q_auto,w_300/v1793548769/bubbergqiodwtq2aaaey.jpg"
   },
   "colors": "Black, White, Peak Green, Matte Matcha Green, Matte Olive Green, Silk Shiny Green/White, Light Blue, Silk Royal Blue, Silk Shiny Sapphire, Yellow, Silk Shiny Red, Silk Shiny Orange, Matte Peach Pink, Silk Deep Purple, Silk Silver, Transparent, Oakwood, Teakwood, Cherrywood, Walnut Wood",
