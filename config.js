@@ -4,21 +4,22 @@
 window.RCS_CONFIG = {
   "home": {
     "fall": {
-      "type": "leaves",
       "amount": 10,
       "opacity": 95,
       "where": "home",
-      "from": "2026-11-11",
-      "to": "2026-11-27",
-      "speed": 3
+      "to": "2026-12-31",
+      "speed": 3,
+      "type": "snow",
+      "from": "2026-11-27"
     },
     "theme": {
-      "--bg": "#cc5404",
-      "--panel": "#cd0e0e",
-      "--panel-2": "#d9544d",
-      "--panel-3": "#ca4a32",
-      "--green": "#94252e",
-      "--cream": "#99451f"
+      "--bg": "#cd0404",
+      "--panel": "#107a48",
+      "--panel-2": "#008509",
+      "--panel-3": "#c0c0c0",
+      "--green": "#d4af37",
+      "--cream": "#c23d00",
+      "--line": "#ffffff"
     },
     "fonts": {
       "heading": "Georgia (classic serif)"
