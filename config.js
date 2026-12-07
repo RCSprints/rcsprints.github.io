@@ -29,7 +29,7 @@ window.RCS_CONFIG = {
     "hero": "https://res.cloudinary.com/dzp0rzb7/image/upload/f_auto,q_auto,w_1200/v1795795939/m8hwzguqacvqhf3vf3kd.jpg",
     "logo": "https://res.cloudinary.com/dzp0rzb7/image/upload/f_auto,q_auto,w_300/v1793548769/bubbergqiodwtq2aaaey.jpg"
   },
-  "colors": "Black, White, Peak Green, Matte Matcha Green, Matte Olive Green, Silk Shiny Green/White, Light Blue, Silk Royal Blue, Silk Shiny Sapphire, Yellow, Silk Shiny Red, Silk Shiny Orange, Matte Peach Pink, Silk Deep Purple, Silk Silver, Transparent, Oakwood, Teakwood, Cherrywood, Walnut Wood",
+  "colors": "Black, White, Peak Green, Matte Matcha Green, Matte Olive Green, Silk Shiny Green/White, Light Blue, Silk Royal Blue, Silk Shiny Sapphire, Yellow, Silk Shiny Red, Silk Shiny Orange, Matte Peach Pink, Silk Deep Purple, Silk Silver, Transparent, Oakwood, Teakwood, Cherrywood, Walnut Wood, Matte Yellow, Matte Purple, Matte Pink, Matte Sky Blue",
   "options": [
     {
       "id": 1,
