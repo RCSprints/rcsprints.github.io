@@ -31,7 +31,7 @@
   let cart = readStorage(STORAGE.cart, []);
   let adminUnlocked = false;
   // ----- Homepage design state (see "Homepage editor" below) -----
-  const BUILD="2026-11-19d";
+  const BUILD="2026-11-20a";
   const HOME_KEY="rcsprints_home_v1";
   const HOME_DEFAULTS = CFG.home || {};
   function deepMerge(a,b){ const o=JSON.parse(JSON.stringify(a||{})); (function m(t,s){ for(const k in s){ if(s[k]&&typeof s[k]==="object"&&!Array.isArray(s[k])){ t[k]=(t[k]&&typeof t[k]==="object")?t[k]:{}; m(t[k],s[k]); } else t[k]=s[k]; } })(o,b||{}); return o; }
@@ -209,7 +209,7 @@
   });
   $("checkout-form").addEventListener("submit",async e=>{
     e.preventDefault();if(!cart.length){showStatus("Your cart is empty","Add at least one print before submitting an order request.");return;}
-    const data=new FormData();data.append("Order_Type","Shopping Cart Order Request");data.append("Customer_Name",$("cart-name").value);data.append("Customer_Email",$("cart-email").value||"Not provided");
+    const data=new FormData();data.append("Order_Type","Shopping Cart Order Request");data.append("Customer_Name",$("cart-name").value);data.append("Customer_Email",$("cart-email").value||"Not provided");data.append("Additional_Details",$("cart-details").value.trim()||"None provided");
     data.append("Cart_Total",$("cart-total").textContent);data.append("Cart_Items_Breakdown",cart.map((i,n)=>`${n+1}. ${i.title} (${[i.color,i.opts].filter(Boolean).join("; ")||"standard"}) — Qty ${i.qty} @ ${i.price}`).join("\n"));
     if(await sendForm(data,$("checkout-button"),"Submit order request ↗")){cart=[];writeStorage(STORAGE.cart,cart);renderCart();closeCart();$("checkout-form").reset();showStatus("Order request sent","Thanks! Your order request was submitted. No payment was taken; the site owner will confirm the details.");}
   });

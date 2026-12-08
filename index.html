@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="rcs-build" content="2026-11-19d">
+  <meta name="rcs-build" content="2026-11-20a">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1611">
   <meta name="description" content="RCSprints — custom 3D printing, ready-made prints, and custom print requests.">
@@ -178,7 +178,7 @@
   <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true" inert>
     <div class="drawer-head"><div><p class="eyebrow">Your selections</p><h2>Print cart</h2></div><button class="icon-button" id="close-cart" aria-label="Close cart">×</button></div>
     <div class="cart-items" id="cart-items"></div>
-    <div class="drawer-bottom"><div class="cart-total"><span>Estimated total</span><strong id="cart-total">$0.00</strong></div><form id="checkout-form"><label>Your name<input id="cart-name" required placeholder="Your name"></label><label>Email (optional)<input id="cart-email" type="email" placeholder="you@example.com"></label><button class="button button-primary button-full" type="submit" id="checkout-button">Submit order request <span>↗</span></button><p class="form-note">No payment is collected on this site. The order is a request for follow-up.</p></form></div>
+    <div class="drawer-bottom"><div class="cart-total"><span>Estimated total</span><strong id="cart-total">$0.00</strong></div><form id="checkout-form"><label>Your name<input id="cart-name" required placeholder="Your name"></label><label>Email (optional)<input id="cart-email" type="email" placeholder="you@example.com"></label><label>Additional details (optional)<textarea id="cart-details" rows="3" maxlength="1000" placeholder="Anything we should know? Deadlines, pickup or delivery, special requests…"></textarea></label><button class="button button-primary button-full" type="submit" id="checkout-button">Submit order request <span>↗</span></button><p class="form-note">No payment is collected on this site. The order is a request for follow-up.</p></form></div>
   </aside>
 
   <div class="modal hidden" id="status-modal" role="dialog" aria-modal="true" aria-labelledby="status-title"><div class="modal-card"><div class="success-mark">✓</div><h2 id="status-title">Request sent</h2><p id="status-message"></p><button class="button button-primary button-full" id="close-status">Back to site</button></div></div>
